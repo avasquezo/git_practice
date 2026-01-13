@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mensajes Positivos Diarios</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_categories">Categorías</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Tu mensaje de hoy</string>
+    <string name="btn_new_message">Nuevo Mensaje</string>
+    <string name="btn_share">Compartir</string>
+    <string name="btn_favorite">Agregar a favoritos</string>
+    <string name="btn_remove_favorite">Quitar de favoritos</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">Mis Favoritos</string>
+    <string name="favorites_empty">No tienes mensajes favoritos aún</string>
+    <string name="favorites_empty_hint">Agrega mensajes que te gusten a favoritos para verlos aquí</string>
+
+    <!-- Categories Screen -->
+    <string name="categories_title">Categorías</string>
+    <string name="category_motivation">Motivación</string>
+    <string name="category_gratitude">Gratitud</string>
+    <string name="category_success">Éxito</string>
+    <string name="category_happiness">Felicidad</string>
+    <string name="category_peace">Paz Interior</string>
+    <string name="category_love">Amor</string>
+
+    <!-- Share -->
+    <string name="share_message">Compartir mensaje</string>
+    <string name="share_text">%1$s\n\n- Mensajes Positivos Diarios</string>
+
+    <!-- General -->
+    <string name="loading">Cargando…</string>
+    <string name="error_generic">Algo salió mal. Por favor intenta de nuevo.</string>
+</resources>
